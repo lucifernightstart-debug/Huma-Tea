@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+  Images folder: keep an "images" folder next to this file with these names
+  images/logo.webp (header logo)
+  images/hero.webp (main photo)
+  images/black-tea.webp, green-tea.webp, peshawari-kehwa.webp, lemon-grass.webp (product photos)
+  Home page file name used in links: index.html (change if your home page has another name)
+-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huma Tea in Peshawar | Pure &amp; Natural Black Tea Delivered in Peshawar</title>
+<meta name="description" content="Order Huma Tea in Peshawar. Rich aroma black tea, green tea, Peshawari kehwa and lemon grass delivered to Hayatabad, University Town, Saddar and across Peshawar.">
+<link rel="preload" as="image" href="images/hero.webp" type="image/webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#F4B400; --crimson:#C81D25; --maroon:#2A0908; --cream:#FFFDF7;
+  --maroon-2:#3d1210; --ink:#2A0908; --muted:#6b4a45;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1120px,92%);margin:0 auto}
+
+/* Premium texture */
+body::before{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E")}
+section,.banner,footer{content-visibility:auto;contain-intrinsic-size:auto 700px}
+
+/* Top bar */
+.topbar{background:linear-gradient(90deg,#8c1219,var(--crimson) 50%,#8c1219);color:#ffe8c2;font-size:.86rem;max-height:40px;overflow:hidden;transition:max-height .35s}
+header.solid .topbar{max-height:0}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:38px}
+.topbar p{display:flex;align-items:center;gap:8px}
+.topbar p .dot{width:8px;height:8px}
+.topbar ul{display:flex;gap:6px;list-style:none}
+.topbar a{display:block;padding:6px 14px;border-radius:50px;font-weight:500;color:#fff;transition:background .25s,color .25s}
+.topbar a:hover{background:var(--gold);color:var(--maroon)}
+
+/* Header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .35s,box-shadow .35s}
+header.solid{background:rgba(42,9,8,.97);box-shadow:0 1px 0 rgba(244,180,0,.45),0 8px 24px rgba(0,0,0,.28)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:78px}
+.logo{display:flex;align-items:center;gap:12px;color:var(--gold);font-family:var(--serif);font-size:1.6rem;font-weight:700}
+.logo img{height:56px;width:auto;border-radius:10px}
+.menu{display:flex;gap:30px;list-style:none}
+.menu>li{position:relative}
+.menu>li>a{display:flex;align-items:center;gap:6px;height:78px}
+.menu a{color:#f6e7c8;font-weight:500;font-size:.98rem;position:relative;padding:4px 0}
+.menu>li>a::after{content:"";position:absolute;left:0;bottom:22px;height:2px;width:0;background:var(--gold);transition:width .3s}
+.menu>li>a:hover::after,.menu>li.open>a::after{width:100%}
+.caret{width:7px;height:7px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(45deg) translateY(-2px);transition:transform .3s;flex:none}
+.has-sub.open .caret{transform:rotate(-135deg) translateY(-2px)}
+.sub{position:absolute;top:100%;left:-18px;min-width:230px;list-style:none;background:var(--maroon-2);border:1px solid rgba(244,180,0,.28);border-top:3px solid var(--gold);border-radius:0 0 16px 16px;padding:10px;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .28s,transform .28s,visibility .28s;box-shadow:0 22px 40px rgba(0,0,0,.45)}
+.sub a{display:block;padding:11px 14px;border-radius:10px;color:#f6e7c8;font-size:.96rem;transition:background .2s,color .2s,padding-left .2s}
+.sub a:hover{background:rgba(244,180,0,.14);color:var(--gold);padding-left:20px}
+.sub small{display:block;color:#bfa27d;font-size:.78rem}
+.has-sub.open>.sub{opacity:1;visibility:visible;transform:none}
+@media(min-width:1181px){.has-sub:hover>.sub,.has-sub:focus-within>.sub{opacity:1;visibility:visible;transform:none}.has-sub:hover .caret{transform:rotate(-135deg) translateY(-2px)}.has-sub:hover>a::after{width:100%}}
+.btn{display:inline-block;background:var(--gold);color:var(--maroon);font-weight:600;padding:14px 30px;border-radius:50px;border:0;cursor:pointer;font-family:var(--sans);font-size:1rem;transition:transform .25s,box-shadow .25s}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-70%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .7s}
+.btn:hover::after{left:130%}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(244,180,0,.4)}
+.btn.ghost{background:transparent;color:var(--gold);border:2px solid var(--gold)}
+.call{display:flex;align-items:center;gap:12px;color:var(--gold);line-height:1.2;padding:8px 18px;border:1px solid rgba(244,180,0,.45);border-radius:50px;transition:background .3s}
+.call .row{display:flex;gap:14px}
+.menu-call{display:none}
+.call a{font-weight:600;font-size:.92rem;color:#fff;letter-spacing:.02em;white-space:nowrap}
+.call a:hover{color:var(--gold)}
+.call small{display:block;font-size:.78rem;color:var(--gold)}
+.dot{width:10px;height:10px;border-radius:50%;background:#3ddc84;flex:none;box-shadow:0 0 0 0 rgba(61,220,132,.6);animation:live 2s infinite}
+@keyframes live{70%{box-shadow:0 0 0 10px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+.burger{display:none;background:none;border:0;cursor:pointer;width:44px;height:44px}
+.burger span{display:block;height:2px;width:26px;background:var(--gold);margin:6px auto;transition:.3s}
+
+/* Hero */
+.hero{min-height:100vh;background:radial-gradient(ellipse at 75% 40%,#7a1a14 0%,var(--maroon) 62%);color:var(--cream);display:flex;align-items:center;position:relative;overflow:hidden;padding:160px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-family:var(--serif);font-size:clamp(2.8rem,7vw,5.4rem);line-height:1.02;font-weight:700;letter-spacing:-.01em}
+.hero h1 span{display:block;background:linear-gradient(100deg,#c98a00,#ffe27a,#F4B400,#ffe27a,#c98a00);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:-250% 0}}
+.hero p{max-width:30em;margin:22px 0 34px;color:#ecd9bd;font-size:1.1rem}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.pack{position:relative;display:grid;place-items:center}
+.pack::before{content:"";position:absolute;width:78%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(244,180,0,.5),transparent 68%);animation:pulse 5s ease-in-out infinite}
+.pack img{position:relative;width:min(430px,86%);height:auto;will-change:transform;border-radius:26px;border:2px solid rgba(244,180,0,.55);box-shadow:0 30px 60px rgba(0,0,0,.55),0 0 0 8px rgba(244,180,0,.08);animation:float 6s ease-in-out infinite}
+.steam{position:absolute;top:2%;left:50%;display:flex;gap:18px;transform:translateX(-50%)}
+.steam i{width:10px;height:70px;border-radius:50%;background:linear-gradient(to top,rgba(255,255,255,.35),transparent);filter:blur(6px);animation:steam 3.6s ease-in infinite}
+.steam i:nth-child(2){animation-delay:1.1s;height:90px}
+.steam i:nth-child(3){animation-delay:2.2s}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-18px) rotate(2deg)}}
+@keyframes pulse{0%,100%{transform:scale(.92);opacity:.8}50%{transform:scale(1.06);opacity:1}}
+@keyframes steam{0%{transform:translateY(30px) scaleX(1);opacity:0}30%{opacity:.8}100%{transform:translateY(-60px) scaleX(2);opacity:0}}
+.hero h1,.hero p,.hero .cta{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+.hero p{animation-delay:.2s}.hero .cta{animation-delay:.4s}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+
+.ticker{background:var(--gold);color:var(--maroon);overflow:hidden;white-space:nowrap;padding:14px 0;font-family:var(--serif);font-weight:700;font-size:1.25rem}
+.ticker div{display:inline-block;animation:tick 28s linear infinite}
+.ticker span{margin:0 26px}
+.ticker i{display:inline-block;width:8px;height:8px;background:var(--crimson);transform:rotate(45deg);margin:0 10px 2px}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* Sections */
+section{padding:100px 0}
+h2{font-family:var(--serif);font-size:clamp(2.1rem,4.5vw,3.3rem);line-height:1.1;font-weight:700;margin-bottom:14px}
+.lead{color:var(--muted);max-width:38em;margin-bottom:50px;font-size:1.08rem}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+
+/* Story strip */
+.story{background:var(--cream)}
+.story .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.story .facts{display:grid;gap:22px}
+.facts div{border-left:4px solid var(--gold);padding:4px 0 4px 20px}
+.facts b{font-family:var(--serif);font-size:1.5rem;color:var(--crimson);display:block}
+
+/* Products */
+.products{background:var(--maroon);color:var(--cream)}
+.products .lead{color:#d9c3a5}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.item{background:var(--maroon-2);border-radius:22px;overflow:hidden;position:relative;transition:transform .4s,box-shadow .4s;display:flex;flex-direction:column}
+.item::before{content:"";position:absolute;inset:0;border-radius:22px;padding:1.5px;background:linear-gradient(160deg,var(--gold),transparent 55%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.35;transition:opacity .4s;pointer-events:none;z-index:2}
+.item:hover::before{opacity:1}
+.item:hover{transform:translateY(-10px);box-shadow:0 24px 40px rgba(0,0,0,.4)}
+.swatch{aspect-ratio:1/1.04;display:grid;place-items:center;position:relative;overflow:hidden}
+.swatch::after{content:"";position:absolute;width:200px;height:200px;border-radius:50%;border:2px solid rgba(255,255,255,.25);transition:transform .6s}
+.item:hover .swatch::after{transform:scale(1.5) rotate(40deg)}
+.swatch img{width:60%;height:auto;position:relative;z-index:1;filter:drop-shadow(0 12px 14px rgba(0,0,0,.4))}
+.swatch.photo::after{display:none}
+.swatch.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;filter:none;transition:transform .7s}
+.item:hover .swatch.photo img{transform:scale(1.05)}
+.s1{background:linear-gradient(135deg,#3b0f0c,#9a2c1a)}
+.s2{background:linear-gradient(135deg,#27501f,#5c9a36)}
+.s3{background:linear-gradient(135deg,#8a3b12,#d98a1f)}
+.s4{background:linear-gradient(135deg,#5d6b12,#a9bd2a)}
+.item .body{padding:24px;display:flex;flex-direction:column;flex:1}
+.item h3{font-family:var(--serif);font-size:1.6rem;line-height:1.15;color:var(--gold)}
+.item p{font-size:.95rem;color:#d9c3a5;margin:10px 0 20px;flex:1}
+.price{font-size:1.5rem;font-weight:600}
+.price small{font-size:.85rem;font-weight:400;color:#d9c3a5}
+.item .btn{margin-top:14px;text-align:center;padding:12px 20px;font-size:.95rem}
+
+/* Cities */
+.cities{background:var(--cream)}
+.city-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.city{padding:34px;border-radius:22px;background:#fff;border:1px solid #f0e1bd;position:relative;overflow:hidden;transition:transform .35s,border-color .35s}
+.city:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 16px 30px rgba(200,29,37,.1)}
+.city::before{content:"";position:absolute;left:0;top:0;height:100%;width:5px;background:var(--crimson)}
+.city h3{font-family:var(--serif);font-size:1.9rem;color:var(--crimson);margin-bottom:8px}
+.city p{color:var(--muted)}
+
+/* Banner */
+.banner{background:linear-gradient(120deg,var(--crimson),#8c1219);color:#fff;text-align:center;padding:80px 0}
+.banner h2{margin-bottom:18px}
+.banner p{max-width:34em;margin:0 auto 30px;color:#ffe8c2}
+
+/* Footer */
+footer{background:var(--maroon);color:#d9c3a5;padding:60px 0 28px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:36px}
+footer h4{font-family:var(--serif);color:var(--gold);font-size:1.4rem;margin-bottom:12px}
+footer li{list-style:none;margin-bottom:6px}
+footer a:hover{color:var(--gold)}
+footer li a{word-break:break-all}
+.copy{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;text-align:center;font-size:.9rem}
+
+/* Mobile */
+@media(max-width:1420px){.nav>.btn{display:none}}
+@media(max-width:1420px){.menu{gap:22px}}
+@media(max-width:1180px){
+  .burger{display:block}
+  .menu{position:absolute;top:100%;left:0;right:0;background:var(--maroon);flex-direction:column;gap:0;padding:0 6%;max-height:0;overflow:hidden;transition:max-height .4s,padding .4s;border-bottom:3px solid var(--gold)}
+  .menu.open{max-height:calc(100vh - 118px);overflow-y:auto;padding:10px 6% 24px}
+  .menu>li{border-bottom:1px solid rgba(255,255,255,.08)}
+  .menu>li>a{height:auto;padding:14px 0;justify-content:space-between}
+  .menu>li>a::after{display:none}
+  .sub{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:0;background:transparent;padding:0 0 0 14px;min-width:0;max-height:0;overflow:hidden;transition:max-height .35s}
+  .has-sub.open>.sub{max-height:340px;padding-bottom:10px}
+  .sub a{padding:10px 12px}
+  .call{margin-left:auto}
+}
+@media(max-width:980px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .hero .wrap,.story .wrap{grid-template-columns:1fr}
+  .pack{order:-1;margin-bottom:10px}
+  .pack img{width:min(300px,74%)}
+  .hero{padding-top:150px}
+}
+@media(max-width:760px){
+  header .nav>.btn{display:none}
+  .swatch{aspect-ratio:1/.92}
+  .swatch img{width:50%}
+  .call{padding:6px 12px;gap:8px;margin-left:auto}.call a{font-size:.88rem}.call .n2,.call .n3{display:none}
+  .menu-call{display:block;padding:16px 0 4px;border-bottom:0!important}
+  .menu-call span{display:block;color:var(--gold);font-size:.85rem;margin-bottom:6px}
+  .menu-call a{display:block;padding:8px 0;font-weight:600;color:#fff}.call small{font-size:.7rem}
+  .logo img{height:44px}
+  .topbar p{display:none}
+  .topbar .wrap{justify-content:center}
+  .topbar ul{width:100%;justify-content:space-between;gap:0}
+  .topbar a{padding:6px 8px;font-size:.82rem}
+  section{padding:70px 0}
+  .grid,.city-grid,.foot{grid-template-columns:1fr}
+  .city{padding:26px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="topbar">
+    <div class="wrap">
+      <p><span class="dot" aria-hidden="true"></span>Open 24/7. Pure &amp; natural tea delivered across Pakistan</p>
+      <ul>
+        <li><a href="#products">Products</a></li>
+        <li><a href="index.html#cities">Cities</a></li>
+        <li><a href="about-us.html">About Us</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap nav">
+    <a href="index.html" class="logo" aria-label="Huma Tea home">
+      <img src="images/logo.webp" alt="Huma Foods logo" width="68" height="56" decoding="async">
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li class="has-sub">
+        <a href="#products" class="sub-toggle" aria-haspopup="true" aria-expanded="false">Products<span class="caret" aria-hidden="true"></span></a>
+        <ul class="sub">
+          <li><a href="black-tea.html">Black Tea<small>Rs 1,600 / kg</small></a></li>
+          <li><a href="green-tea.html">Green Tea<small>Rs 4,000 / kg</small></a></li>
+          <li><a href="peshawari-kehwa.html">Peshawari Kehwa<small>Rs 1,800 / kg</small></a></li>
+          <li><a href="lemon-grass.html">Lemon Grass<small>Rs 1,200 / kg</small></a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <a href="index.html#cities" class="sub-toggle" aria-haspopup="true" aria-expanded="false">Cities<span class="caret" aria-hidden="true"></span></a>
+        <ul class="sub">
+          <li><a href="huma-tea-lahore.html">Lahore</a></li>
+          <li><a href="huma-tea-karachi.html">Karachi</a></li>
+          <li><a href="huma-tea-islamabad.html">Islamabad</a></li>
+          <li><a href="huma-tea-peshawar.html">Peshawar</a></li>
+        </ul>
+      </li>
+      <li><a href="about-us.html">About Us</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li class="menu-call"><span>Call us, open 24/7</span><a href="tel:+923334239537">+92 333 4239537</a><a href="tel:+923335744244">+92 333 5744244</a><a href="tel:+923393000321">+92 339 3000321</a></li>
+    </ul>
+    <div class="call">
+      <span class="dot" aria-hidden="true"></span>
+      <span class="nums">
+        <span class="row"><a href="tel:+923334239537">+92 333 4239537</a><a href="tel:+923335744244" class="n2">+92 333 5744244</a><a href="tel:+923393000321" class="n3">+92 339 3000321</a></span>
+        <small>Open 24/7</small>
+      </span>
+    </div>
+    <a href="#products" class="btn">Buy Now</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- Hero -->
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Huma Tea in<span>Peshawar</span>Pure &amp; Natural Black Tea</h1>
+      <p>In Peshawar, tea is a tradition of hospitality, and no gathering is complete without a hot cup. Huma Tea brings the city pure, natural black tea with a rich aroma, a deep golden-red colour and a bold, satisfying taste in every cup. If you are looking for the best black tea in Peshawar, Huma Tea is made for you.</p>
+      <p style="margin-top:-12px">Our Pakistani black tea is made from carefully selected tea leaves and sealed fresh in premium red and gold packaging. That keeps the aroma strong and the flavour intact from our facility to your kitchen. Whether you love a creamy doodh patti, a strong kadak chai or a light kawa, Huma Tea delivers the perfect colour and taste every time.</p>
+      <div class="cta">
+        <a href="#products" class="btn">Shop Our Tea</a>
+        <a href="#peshawar" class="btn ghost">Delivery in Peshawar</a>
+      </div>
+    </div>
+    <div class="pack">
+      <img id="heroPack" src="images/hero.webp" alt="Huma Tea packet on a table with a cup of chai" width="430" height="459" fetchpriority="high" decoding="async">
+    </div>
+  </div>
+</div>
+
+<div class="ticker" aria-hidden="true"><div>
+  <span>Pure &amp; Natural</span><i></i><span>Rich Aroma</span><i></i><span>Fresh Sealed Packing</span><i></i><span>Delivered 24/7</span><i></i>
+  <span>Pure &amp; Natural</span><i></i><span>Rich Aroma</span><i></i><span>Fresh Sealed Packing</span><i></i><span>Delivered 24/7</span><i></i>
+</div></div>
+
+<!-- Story -->
+<section class="story" id="about">
+  <div class="wrap">
+    <div class="reveal">
+      <h2>Why Peshawar Chooses Huma Tea</h2>
+      <p class="lead" style="margin-bottom:0">There are many tea brands available in Peshawar, but few combine purity, freshness and fair pricing the way Huma Tea does. Our tea patti is free from artificial colour and unnecessary additives. It is simply real tea, brewed the way Pakistan likes it.</p>
+    </div>
+    <div class="facts reveal">
+      <div><b>Rich Aroma</b>A fragrance you notice with the first pour</div>
+      <div><b>Deep, Bold Colour</b>More colour from less tea leaf</div>
+      <div><b>Strong, Balanced Taste</b>Perfect with milk, sugar or on its own</div>
+      <div><b>Fresh Sealed Packaging</b>Every tea packet locks in freshness</div>
+      <div><b>Fair Pricing</b>Premium quality at a price that makes sense</div>
+    </div>
+  </div>
+</section>
+
+<!-- Products -->
+<section class="products" id="products">
+  <div class="wrap">
+    <h2 class="reveal">Tea Packets &amp; Tea Bags for Every Home in Peshawar</h2>
+    <p class="lead reveal" style="margin-bottom:18px">Huma Tea has the right format for every home, office and occasion in Peshawar. Our family-size tea packets suit daily household use, gatherings and bulk buying. Our tea bags are made for convenience, giving you a perfect cup in under a minute at the office, at home or on the go.</p>
+    <p class="lead reveal">Shoppers who compare tea pack price in Peshawar and tea bag price across brands will find Huma Tea a smart balance of quality and value. Every pack is made to give you more cups, more flavour and more satisfaction.</p>
+    <div class="grid">
+      <article class="item reveal" id="black-tea">
+        <div class="swatch s1 photo"><img src="images/black-tea.webp" alt="Huma Black Tea packet with a cup of chai" width="520" height="555" loading="lazy" decoding="async"></div>
+        <div class="body">
+          <h3><a href="black-tea.html" style="color:inherit;text-decoration:none">Black Tea</a></h3>
+          <p>Bold, dark and full of aroma. The everyday doodh patti chai that tastes right every time.</p>
+          <div class="price">Rs 1,600 <small>/ 1 kg</small></div>
+          <a href="https://wa.me/923334239537?text=I%20want%20to%20order%20Huma%20Black%20Tea%20in%20Peshawar" class="btn">Order Now</a>
+        </div>
+      </article>
+      <article class="item reveal" id="green-tea">
+        <div class="swatch s2 photo"><img src="images/green-tea.webp" alt="Huma Green Tea packet with a cup of tea" width="520" height="555" loading="lazy" decoding="async"></div>
+        <div class="body">
+          <h3><a href="green-tea.html" style="color:inherit;text-decoration:none">Green Tea</a></h3>
+          <p>Light, fresh and clean. A gentle cup for the morning or after a heavy meal.</p>
+          <div class="price">Rs 4,000 <small>/ 1 kg</small></div>
+          <a href="https://wa.me/923334239537?text=I%20want%20to%20order%20Huma%20Green%20Tea%20in%20Peshawar" class="btn">Order Now</a>
+        </div>
+      </article>
+      <article class="item reveal" id="peshawari-kehwa">
+        <div class="swatch s3 photo"><img src="images/peshawari-kehwa.webp" alt="Huma Peshawari Kehwa packet with a cup of tea" width="520" height="555" loading="lazy" decoding="async"></div>
+        <div class="body">
+          <h3><a href="peshawari-kehwa.html" style="color:inherit;text-decoration:none">Peshawari Kehwa</a></h3>
+          <p>Traditional kehwa with a warm, spiced fragrance. Perfect for cold evenings and special guests.</p>
+          <div class="price">Rs 1,800 <small>/ 1 kg</small></div>
+          <a href="https://wa.me/923334239537?text=I%20want%20to%20order%20Huma%20Peshawari%20Kehwa%20in%20Peshawar" class="btn">Order Now</a>
+        </div>
+      </article>
+      <article class="item reveal" id="lemon-grass">
+        <div class="swatch s4 photo"><img src="images/lemon-grass.webp" alt="Huma Lemon Grass packet" width="520" height="555" loading="lazy" decoding="async"></div>
+        <div class="body">
+          <h3><a href="lemon-grass.html" style="color:inherit;text-decoration:none">Lemon Grass</a></h3>
+          <p>A soft citrus aroma and a soothing, refreshing taste. Brew it hot or serve it cold.</p>
+          <div class="price">Rs 1,200 <small>/ 1 kg</small></div>
+          <a href="https://wa.me/923334239537?text=I%20want%20to%20order%20Huma%20Lemon%20Grass%20in%20Peshawar" class="btn">Order Now</a>
+        </div>
+      </article>
+    </div>
+    <div style="margin-top:80px">
+      <h2 class="reveal">Black Tea Price in Peshawar: Real Value in Every Cup</h2>
+      <p class="lead reveal" style="margin-bottom:0">With rising grocery costs, getting real value matters. The black tea price in Peshawar varies widely by brand, grade and packaging. Huma Tea aims to give you premium-grade flavour at a competitive price. Our strong, full-bodied leaf means you use less tea per cup and get more cups from every pack, so your money goes further without any compromise on taste.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Peshawar -->
+<section class="cities" id="cities">
+  <div class="wrap">
+    <h2 class="reveal">Huma Tea in Peshawar</h2>
+    <p class="lead reveal">We serve homes, shops and offices across the tea-loving city of Peshawar.</p>
+    <div class="city-grid">
+      <div class="city reveal" id="peshawar">
+        <h3>Huma Tea in Peshawar</h3>
+        <p>In Peshawar, tea is a tradition of hospitality. From the famous tea houses around Qissa Khwani Bazaar to family homes in Hayatabad, University Town and Saddar, no gathering is complete without a hot cup. Peshawar tea lovers prefer a strong, deeply coloured tea patti, and Huma Tea's black tea delivers that bold character. On cold winter evenings, a cup of Huma Tea brings warmth, aroma and the comfort of true Peshawari hospitality.</p>
+      </div>
+      <div class="city reveal">
+        <h3>Kehwa &amp; Winter Evenings</h3>
+        <p>Peshawar's cold evenings call for something warm. Along with our bold black tea, Huma Peshawari Kehwa brings a spiced, fragrant cup that suits family gatherings and special guests, and our Green Tea and Lemon Grass offer lighter options after a heavy meal.</p>
+      </div>
+      <div class="city reveal">
+        <h3>Shops, Offices &amp; Gatherings</h3>
+        <p>From busy bazaars and tea stalls to offices and family gatherings, Peshawar drinks tea all day long. Huma Tea's sealed packets and convenient tea bags keep the aroma and freshness intact, whether you buy one pack for home or in bulk for business.</p>
+      </div>
+      <div class="city reveal">
+        <h3>Order Anywhere in Peshawar</h3>
+        <p>Whether you live in Hayatabad, University Town, Saddar or another part of Peshawar, you can order Huma Tea by phone or WhatsApp, any time of day. Pick your tea, send us your address and we will take care of the rest.</p>
+      </div>
+    </div>
+    <div style="margin-top:80px">
+      <h2 class="reveal">Quality You Can Taste, Freshness You Can Trust</h2>
+      <p class="lead reveal" style="margin-bottom:0">When choosing a tea brand in Peshawar, three things matter most: purity, freshness and consistency. Huma Tea delivers all three. Every batch is blended for rich aroma, strong colour and a smooth taste, and every pack is sealed to keep the leaf fresh until the moment you open it. Customers choose Huma Tea because they can taste the difference from the very first sip.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Banner -->
+<div class="banner" id="contact">
+  <div class="wrap reveal">
+    <h2>Order Huma Tea in Peshawar Today</h2>
+    <p>Get Huma Tea's premium black tea, tea packets and tea bags delivered in Peshawar. Browse our range, compare the tea pack price in Peshawar, and pick the pack that suits your home, office or business.</p>
+    <a href="https://wa.me/923334239537?text=I%20want%20to%20order%20Huma%20Tea%20in%20Peshawar" class="btn">Order on WhatsApp</a>
+    <p style="margin:22px 0 0;font-size:.98rem"><a href="mailto:humateaoffical@gmail.com">humateaoffical@gmail.com</a></p>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h4>Huma Tea</h4>
+        <p>Pure and natural tea with a rich aroma. Proudly packed by Huma Foods, Pakistan.</p>
+      </div>
+      <div>
+        <h4>Our Fleet</h4>
+        <ul>
+          <li><a href="#products">Products</a></li>
+          <li><a href="index.html#cities">Cities</a></li>
+          <li><a href="about-us.html">About Us</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+923334239537">+92 333 4239537</a></li>
+          <li><a href="tel:+923335744244">+92 333 5744244</a></li>
+          <li><a href="tel:+923393000321">+92 339 3000321</a></li>
+          <li><a href="mailto:humateaoffical@gmail.com">humateaoffical@gmail.com</a></li>
+          <li>Lahore, Pakistan</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 Huma Foods. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+  var header=document.querySelector('header'),burger=document.getElementById('burger'),menu=document.getElementById('menu');
+  function onScroll(){header.classList.toggle('solid',window.scrollY>40)}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open);
+  });
+  function closeSubs(except){document.querySelectorAll('.has-sub.open').forEach(function(li){if(li!==except){li.classList.remove('open');li.querySelector('.sub-toggle').setAttribute('aria-expanded',false)}})}
+  document.querySelectorAll('.sub-toggle').forEach(function(t){
+    t.addEventListener('click',function(e){
+      if(matchMedia('(hover:none)').matches||innerWidth<=1180){
+        e.preventDefault();
+        var li=t.parentNode,o=!li.classList.contains('open');
+        closeSubs(li);li.classList.toggle('open',o);t.setAttribute('aria-expanded',o);
+      }
+    });
+  });
+  document.addEventListener('click',function(e){if(!e.target.closest('.has-sub'))closeSubs()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeSubs()});
+  menu.addEventListener('click',function(e){
+    var a=e.target.closest('a');
+    if(a&&!a.classList.contains('sub-toggle')){menu.classList.remove('open');burger.setAttribute('aria-expanded',false);closeSubs()}
+  });
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
+  },{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(function(el,i){el.style.transitionDelay=(i%4)*90+'ms';io.observe(el)});
+  var hp=document.getElementById('heroPack');
+  var pk=hp;
+  if(pk&&matchMedia('(hover:hover)').matches){
+    document.querySelector('.hero').addEventListener('mousemove',function(e){
+      var x=(e.clientX/innerWidth-.5)*10,y=(e.clientY/innerHeight-.5)*-10;
+      pk.style.translate=x+'px '+y+'px';
+    },{passive:true});
+  }
+</script>
+</body>
+</html>
